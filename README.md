@@ -26,7 +26,6 @@ _(Add screenshots here.)_
 
 ## Results from real use
 
-_(Add after using it with the family: how long it has run, how many rounds were confirmed, feedback from family members.)_
 
 ## What it does
 
@@ -151,4 +150,4 @@ The parts that need real Telegram (sending messages, reading "xong", re-remindin
 
 ## License
 
-MIT License. _(Choose "MIT License" when creating the repository on GitHub.)_
+MIT License.
